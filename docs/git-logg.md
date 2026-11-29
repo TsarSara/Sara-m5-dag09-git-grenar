@@ -50,6 +50,9 @@ Klistra in `git log --oneline --graph --all` efter merge:
 ```
 
 Fråga: Vad är skillnaden mellan en *fast-forward*-merge och en merge som skapar en egen merge-commit? Svara med egna ord:
+Fast-forward är när det inte har lagts till nåt på main sen jag skapade branchen. Koden från den andra branchen läggs till på main. Git flyttar pekaren längst fram. 
+
+Om det skrivits både på main och den andra branchen går det inte att flytta fram mains pekare, utan de båda grenarna måste kopplas ihop med en merge-commit.
 
 
 ## 3. Konflikten
