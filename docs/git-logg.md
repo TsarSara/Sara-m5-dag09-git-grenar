@@ -5,8 +5,32 @@ Klistra in utskrifter och svara på frågorna. Det här är din dokumentation av
 ## 1. Utgångsläget
 Skriv ut `git log --oneline --graph --all` direkt efter att du klonat. Klistra in här:
 
-```
-(klistra in)
+```$ git log --oneline --graph --all
+* 5a5841d (HEAD -> main, origin/main, origin/HEAD) Modul 5 i TypeScript med Vite
+* 3804533 Add files via upload
+* f7a13a4 Add files via upload
+* c9a0075 Initial commit
+
+saraj@LAPTOP-SG24K4UR MINGW64 ~/OneDrive/Documents/GitHub/Sara-m5-dag09-git-grenar (main)
+$ git branch -a
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+
+saraj@LAPTOP-SG24K4UR MINGW64 ~/OneDrive/Documents/GitHub/Sara-m5-dag09-git-grenar (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        package-lock.json
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+saraj@LAPTOP-SG24K4UR MINGW64 ~/OneDrive/Documents/GitHub/Sara-m5-dag09-git-grenar (main)
+$ 
+
 ```
 
 ## 2. Merge utan konflikt
