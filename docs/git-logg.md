@@ -37,7 +37,16 @@ $
 Klistra in `git log --oneline --graph --all` efter merge:
 
 ```
-(klistra in)
+*   394f030 (HEAD -> main) Merge branch 'meny-nyheter'
+|\  
+| * 08a3439 (meny-nyheter) Add Räkmacka to meny
+* | 8430e57 Add phone number
+|/  
+* cc6181d docs: add initial git log documentation
+* 5a5841d (origin/main, origin/HEAD) Modul 5 i TypeScript med Vite
+* 3804533 Add files via upload
+* f7a13a4 Add files via upload
+* c9a0075 Initial commit
 ```
 
 Fråga: Vad är skillnaden mellan en *fast-forward*-merge och en merge som skapar en egen merge-commit? Svara med egna ord:
