@@ -5,3 +5,4 @@
 - Ostmacka, 59 kr
 - Latte, 45 kr
 - Räkmacka, 99 kr
+- Banan, 18 kr
