@@ -95,7 +95,7 @@ https://github.com/TsarSara/Sara-m5-dag09-git-grenar/pull/1
 ## 6. Reflektion
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
 
-
+Det kan göra så att de andras kod försvinner från den gemensamma branchen. Deras committs kan skrivas över. 
 
 Steg 8.
 .env kan innehålla information som man inte vill ska bli synlig för obehöriga. Det kan tex vara API-nycklar och lösenord. Om du gör en commit så kan den hemliga informationen läcka eftersom innehållet sparas i Git historiken. Pushar du upp detta till GitHub kan andra få tillgång till innehållet även om du tagit bort .env. 
