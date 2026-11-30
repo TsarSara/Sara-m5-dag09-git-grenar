@@ -96,3 +96,8 @@ Länk till din pull request (på ditt eget repo):
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
 
 
+
+Steg 8.
+.env kan innehålla information som man inte vill ska bli synlig för obehöriga. Det kan tex vara API-nycklar och lösenord. Om du gör en commit så kan den hemliga informationen läcka eftersom innehållet sparas i Git historiken. Pushar du upp detta till GitHub kan andra få tillgång till innehållet även om du tagit bort .env. 
+
+
