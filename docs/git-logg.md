@@ -71,17 +71,22 @@ Röda dagar: stängt
 
 ```
 
-Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
-
+Fråga: Vad betyder: 
+`<<<<<<< HEAD` Här börjar den version jag står på, Main i det här fallet. 
+`=======` Det här skiljer de två verionerna åt.
+`>>>>>>> grennamn` Här avslutas den andra versionen, den jag försökte lägga till i main. Grennamn rod-dag-sen.
 
 Hur löste du den, och varför blev det så?
 Jag valde incoming change. När jag klickade på valet försvann alla `<<<<<<< HEAD`, `=======` och `>>>>>>>`.
 Det blev en konflikt eftersom jag hade ändrat på samma kod i två olika grenar. Jag var vungen att välja det alternativ som var bäst. 
 
-
 ## 4. Ångra
-Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
-
+Vad är skillnaden mellan 
+`git restore` Ångrar ändringar som inte är committade. Ändringen sparas inte i historiken.
+`git revert` Tar bort ändringar från tidigare commit, skapar en ny och behåller historiken. Funkar om man pushat.
+`git reset` Flyttar HEAD, pekaren, bakåt till en tidigare commit. Förändrar historiken. Funkar inte om man redan pushat. 
+Vilken är säkrast när ändringen redan är pushad?
+`git revert`, historiken finns kvar, mindre risk att förstöra för andra, eller för sig själv. 
 
 ## 5. Pull request
 Länk till din pull request (på ditt eget repo):
