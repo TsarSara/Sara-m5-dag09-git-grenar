@@ -59,13 +59,24 @@ Om det skrivits både på main och den andra branchen går det inte att flytta f
 Klistra in filen med konfliktmarkörerna, precis som den såg ut innan du löste den:
 
 ```
-(klistra in)
+# Öppettider
+
+Vardagar: 07–18
+<<<<<<< HEAD
+Helger: 10–17
+=======
+Helger: 09–18
+>>>>>>> oppettider-sommar
+Röda dagar: stängt
+
 ```
 
 Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
 
 
 Hur löste du den, och varför blev det så?
+Jag valde incoming change. När jag klickade på valet försvann alla `<<<<<<< HEAD`, `=======` och `>>>>>>>`.
+Det blev en konflikt eftersom jag hade ändrat på samma kod i två olika grenar. Jag var vungen att välja det alternativ som var bäst. 
 
 
 ## 4. Ångra
