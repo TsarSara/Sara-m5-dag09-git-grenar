@@ -2,4 +2,4 @@
 
 Vardagar: 07–18
 Helger: 09–18
-Röda dagar: stängt
+Röda dagar: 09-12
